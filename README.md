@@ -1,4 +1,4 @@
-# Assignment-no-2# Assignment No: 2
+# Assignment-no-2
 
 # 1. WAP to add two numbers in Python
 a = int(input("Enter first number: "))
